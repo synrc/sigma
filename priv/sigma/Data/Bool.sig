@@ -1,0 +1,10 @@
+module Data.Bool where
+
+data Bool : Type where
+  True  : Bool
+  False : Bool
+
+not : Bool -> Bool
+not = \b -> case b of
+  True  -> False
+  False -> True
